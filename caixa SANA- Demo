@@ -1,0 +1,9 @@
+camisa_manga_curta = 60.00
+  caneca_preta = 30.00
+  caneca_branca = 30.00
+    camisa_manga_longa = 75.00
+    examples:
+  total_compra = caneca_preta + camisa_manga_curta
+print(total_compra)
+total_compra = 2 * camisa_manga_curta
+print(total_compra)
